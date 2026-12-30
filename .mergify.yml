@@ -2,3 +2,6 @@ commands_restrictions:
   queue:
     conditions:
       - base = main
+  copy:
+    conditions:
+      - base = main
